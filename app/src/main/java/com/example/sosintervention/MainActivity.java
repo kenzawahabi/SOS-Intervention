@@ -9,7 +9,7 @@ import android.widget.ListView;
 import androidx.appcompat.app.AppCompatActivity;
 
 import java.util.ArrayList;
-
+// Initialisation de l'application SOS Intervention
 public class MainActivity extends AppCompatActivity {
 
     private ArrayList<Expert> listeExperts;
