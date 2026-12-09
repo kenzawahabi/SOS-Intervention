@@ -1,4 +1,4 @@
-package com.example.sosinterventionds2;
+package com.example.sosintervention;
 
 import android.content.Context;
 import android.graphics.Color;

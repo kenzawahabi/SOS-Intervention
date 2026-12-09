@@ -1,4 +1,4 @@
-package com.example.sosinterventionds2;
+package com.example.sosintervention;
 
 public class Expert {
     private String nom;
