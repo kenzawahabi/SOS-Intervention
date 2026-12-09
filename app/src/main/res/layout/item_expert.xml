@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ligneExpert"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/imgExpert"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:src="@mipmap/ic_launcher"
+        android:scaleType="centerCrop"
+        android:contentDescription="Icône de spécialité"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingStart="12dp">
+
+        <TextView
+            android:id="@+id/txtNom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ahmed"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#222222"/>
+
+        <TextView
+            android:id="@+id/txtSpecialite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Plombier"
+            android:textSize="14sp"
+            android:textColor="#666666"/>
+
+        <TextView
+            android:id="@+id/txtTarif"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="45 DT/h"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtDisponibilite"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="● Disponible"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32"/>
+
+</LinearLayout>
