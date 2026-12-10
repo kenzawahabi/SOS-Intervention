@@ -12,8 +12,8 @@ Mini-projet (DS 2) - Développement Mobile - 3ème BI - FSEGT - 2026-2027
 
 | Membre | Branche Git | Partie réalisée |
 |---|---|---|
-| Kenza Wahabi |kenza| Modèle de données, annuaire (MainActivity), adaptateur, filtre |
-| Takwa BenSalem | takwa | Fiche d'intervention (DetailActivity), Intents implicites |
+| Kenza Wahabi A03 |kenza| Modèle de données, annuaire (MainActivity), adaptateur, filtre |
+| Takwa BenSalem A04 | takwa | Fiche d'intervention (DetailActivity), Intents implicites |
 
 
 ## Objectifs
