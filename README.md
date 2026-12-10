@@ -1,6 +1,6 @@
-#🚨 SOS Intervention
+# SOS Intervention
 
-##📌 Présentation du projet
+## Présentation du projet
 
 SOS Intervention est une application mobile Android native qui permet aux utilisateurs de trouver rapidement des professionnels spécialisés dans les services d'intervention à domicile.
 
@@ -16,7 +16,7 @@ Mini-projet (DS 2) - Développement Mobile - 3ème BI - FSEGT - 2026-2027
 | Takwa BenSalem | `takwa` | Fiche d'intervention (`DetailActivity`), Intents implicites |
 
 
-##🎯 Objectifs
+## Objectifs
 
 Faciliter la recherche de professionnels à domicile.
 
