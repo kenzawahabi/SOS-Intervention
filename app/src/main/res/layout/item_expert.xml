@@ -58,5 +58,6 @@
         android:textSize="12sp"
         android:textStyle="bold"
         android:textColor="#2E7D32"/>
-
+    <!-- تصميم عنصر خبير واحد في قائمة المحترفين -->
+    <!-- Interface d'affichage d'un professionnel dans la liste des experts -->
 </LinearLayout>
