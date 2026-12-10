@@ -31,8 +31,8 @@ Localiser les experts et demander un devis.
 ## Fonctionnalités
 
 ### Écran 1 : l'annuaire (MainActivity)
-- Liste de 12 experts chargée en mémoire dans une `ArrayList<Expert>`.
-- Case à cocher **« Afficher uniquement les disponibles »** : la liste est mise à jour avec `notifyDataSetChanged()` sur le **même** `ExpertAdapter`, sans nouvelle instance.
+- Liste de 12 experts chargée en mémoire dans une ArrayList<Expert>.
+- Case à cocher **« Afficher uniquement les disponibles »** : la liste est mise à jour avec notifyDataSetChanged() sur le **même** `ExpertAdapter`, sans nouvelle instance.
 - Chaque ligne affiche : l'icône de la spécialité, le nom en gras, la spécialité, le tarif (ex. `45 DT/h`) et une pastille verte (disponible) ou rouge (indisponible).
 - Règle d'affichage conditionnel dans `getView()` : si l'expert est **indisponible ET** son tarif est **strictement supérieur à 50 DT**, la ligne passe en gris clair et le tarif s'affiche en rouge barré.
 - Un clic sur une ligne ouvre `DetailActivity` avec un Intent explicite, en transmettant toutes les informations de l'expert et sa position dans la liste affichée.
